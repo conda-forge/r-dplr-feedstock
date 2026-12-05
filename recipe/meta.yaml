@@ -1,4 +1,4 @@
-{% set version = "1.7.9" %}
+{% set version = "1.9.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/dplR_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/dplR/dplR_{{ version }}.tar.gz
-  sha256: 4c7b2790d7da59d50626ca44ffbca90b9e047332d2d0fcc433bab5ed3053b02b
+  sha256: b961607e27599257ba5420f2ff0f90d0f291446112441b0aaf88c8f7e6fdf3c6
 
 build:
   # Checking windows to see if it passes. Uncomment the line if it fails.
